@@ -9,7 +9,7 @@ Demo of **code graph** search over a large Python repository — based on the Co
 ```bash
 git clone <repo-url>
 cd CGM-Demo
-pip install rapidfuzz   # optional, enables fuzzy name matching
+pip install rapidfuzz   # optional (if you want to build graph no need to download this)
 ```
 
 ---
@@ -19,7 +19,7 @@ pip install rapidfuzz   # optional, enables fuzzy name matching
 ### Build graph and run demo queries
 
 ```bash
-python3 -m code_graph.demo --repo scikit-learn
+python3 -m code_graph.demo --repo scikit-learn # or you can put any repo you want
 ```
 
 ### Search with a custom query
